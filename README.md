@@ -11,7 +11,7 @@
 **Tables and how they connect.** tournaments (real) and country_costs (generated: estimated flight, hotel per night and food per day for each country). They join on country, so each tournament gets an estimated budget.
 
 **AI step.** A model reads the sentence the player types and pulls out their gender, budget, levels, surface, region and months. Those values go into the SQL query as parameters, so a player can just describe their season instead of setting every filter.
-Write your plan here and commit it before any code.
+
 
 ## How to use it
 
